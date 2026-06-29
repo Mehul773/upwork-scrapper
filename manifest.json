@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Upwork Job → JSON",
+  "version": "0.1.0",
+  "description": "One-click copy of any Upwork job (detail page or search result) as clean JSON — structured fields plus full text — ready to paste into any AI or agent. Reads only the page you're viewing; nothing leaves your browser.",
+  "host_permissions": ["https://*.upwork.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://*.upwork.com/*"],
+      "js": ["src/extract.js", "src/content.js"],
+      "css": ["src/content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Upwork Job → JSON"
+  }
+}

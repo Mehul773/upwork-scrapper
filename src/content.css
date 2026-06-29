@@ -1,0 +1,52 @@
+/* Floating button on a job-detail page */
+#ujj-fab.ujj-copy-btn {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 2147483647;
+  padding: 11px 16px;
+  font: 600 14px/1 -apple-system, "Segoe UI", system-ui, sans-serif;
+  color: #fff;
+  background: #14a800; /* Upwork green */
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+  transition: transform 0.12s ease, background 0.12s ease;
+}
+#ujj-fab.ujj-copy-btn:hover {
+  transform: translateY(-1px);
+  background: #108a00;
+}
+
+/* Small per-card button in search results */
+.ujj-copy-btn.ujj-mini {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 50;
+  padding: 5px 9px;
+  font: 600 11px/1 -apple-system, "Segoe UI", system-ui, sans-serif;
+  color: #14a800;
+  background: #fff;
+  border: 1px solid #14a800;
+  border-radius: 7px;
+  cursor: pointer;
+  opacity: 0.85;
+}
+.ujj-copy-btn.ujj-mini:hover {
+  opacity: 1;
+  background: #f2fbef;
+}
+
+/* Copied / failed feedback (both sizes) */
+.ujj-copy-btn.ujj-ok {
+  background: #14a800 !important;
+  color: #fff !important;
+  border-color: #14a800 !important;
+}
+.ujj-copy-btn.ujj-err {
+  background: #d4380d !important;
+  color: #fff !important;
+  border-color: #d4380d !important;
+}
