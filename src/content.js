@@ -62,9 +62,12 @@
   }
 
   function isDetailPage() {
+    // Upwork opens a job at BOTH /jobs/~<id> and /nx/search/jobs/details/~<id>,
+    // so match either; fall back to "this page shows a single job's description + client block".
     return (
-      /\/jobs\/~/.test(location.pathname) ||
-      !!document.querySelector('[data-test="job-details"], [data-test="JobDetails"]')
+      /\/jobs\/(?:details\/)?~/.test(location.pathname) ||
+      (!!document.querySelector('[data-test="Description"]') &&
+        !!document.querySelector('[data-test="about-client-container"]'))
     );
   }
 
